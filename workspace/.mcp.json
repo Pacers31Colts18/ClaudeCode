@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "microsoft-learn": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    },
+    "intune-settings-catalog-viewer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "intune-settings-catalog-viewer-mcp"
+      ]
+    }
+  }
+}
